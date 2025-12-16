@@ -36,3 +36,22 @@
     transform: rotate(360deg);
   }
 }
+/* Custom slider thumb for algorithm visualizer */
+.slider::-webkit-slider-thumb {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  background: linear-gradient(to right, #a855f7, #ec4899);
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+.slider::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  background: linear-gradient(to right, #a855f7, #ec4899);
+  cursor: pointer;
+  border-radius: 50%;
+  border: none;
+}
+
